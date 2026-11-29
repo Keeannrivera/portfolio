@@ -10,7 +10,7 @@ A responsive personal portfolio website that showcases my skills, projects, and 
 - Skills section with badges grouped by category
 - Project cards with a screenshot, description, tech tags, source code link, and live demo link
 - Project filter buttons (All, My Projects, Team Projects)
-- Capstone showcase: Vaccination Management System
+- Thesis showcase: CocoTech, a web-based coconut seedling monitoring and reporting system
 - Scroll animations and a scroll progress bar
 - Contact section with email and social links
 
@@ -19,7 +19,7 @@ A responsive personal portfolio website that showcases my skills, projects, and 
 |---|---|---|
 | Burger Bliss | A homepage for a fictional burger restaurant | HTML |
 | Calculator | A working calculator for basic math | HTML, CSS, JavaScript |
-| Vaccination Management System | My CIT 240 capstone project for tracking vaccination records | PHP, MySQL, HTML, CSS, JavaScript |
+| CocoTech System | Thesis project: web-based monitoring and reporting of coconut seedlings for admins, farmers, and technicians | PHP, MySQL, HTML, CSS, JavaScript |
 
 ## Project Structure
 ```
@@ -49,6 +49,7 @@ HTML5 · CSS3 · JavaScript · Git · GitHub Pages
 ## Contact
 - Email: riverakeeann@gmail.com
 - GitHub: https://github.com/Keeannrivera
+- LinkedIn: https://www.linkedin.com/in/keeann-rivera-/
 - Location: Iloilo City, Philippines
 
 © 2026 Kee Ann T. Rivera
